@@ -52,7 +52,7 @@ flowchart LR
 |---:|---:|---:|---:|---:|---:|
 | 100% | 60% | 74.2% | 80% | 20% | 23.3 s |
 
-Retrieval is solved for this set; the weak points are citation accuracy, refusing out-of-scope questions and latency. The follow-up project [civil-code-llm](https://github.com/0Xuser100/civil-code-llm) fine-tunes the same 3B model with QLoRA on grounded and abstention examples and serves it with vLLM to address exactly those three. The evaluation set is small and focused on legal capacity (Articles 44–46); the metrics are string-based signals, not legal judgement.
+Retrieval is solved for this set; the weak points are citation accuracy, refusing out-of-scope questions and latency. The follow-up project [civil-code-llm](https://github.com/mahmoud-abdelhamid-ai/civil-code-llm) fine-tunes the same 3B model with QLoRA on grounded and abstention examples and serves it with vLLM to address exactly those three. The evaluation set is small and focused on legal capacity (Articles 44–46); the metrics are string-based signals, not legal judgement.
 
 ## Quick start
 
